@@ -22,7 +22,7 @@ with device telemetry, traffic analysis and read-only AI investigation.
   <br>
   <a href="https://discord.gg/KB3egvEWQc"><strong>Join the NetwOS testing community</strong></a>
   <br>
-  <sub>Complete verification to join the discussion. Beta access is provided individually by @SeHou.</sub>
+  <sub>Complete verification to join the discussion.</sub>
 </p>
 
 <img src="assets/overview.png" width="1120" alt="Dark NetwOS Overview with gateway health, traffic identification, device artwork and measured activity charts">
