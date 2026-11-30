@@ -6,6 +6,8 @@ Download the [Windows, Linux or Docker beta package from NetwOS-preview](https:/
 
 ## 1. Start NetwOS
 
+### Windows or Linux executable
+
 Choose the package for **Windows x64** or **Linux x64**. Extract it into a dedicated writable folder. The dashboard is included in the executable. You do not need Rust, Go, Node.js or a separate web server.
 
 On Windows, open PowerShell in that folder:
@@ -28,7 +30,37 @@ Keep the terminal open, then visit **http://127.0.0.1:8090** on the same compute
 
 The first launch creates a `data` folder containing the database and encryption key. Keep that folder private and back up the complete folder together. Stop the app with Ctrl+C before making a filesystem copy.
 
-For the Docker beta package, load the supplied image archive, set `NETWOS_BETA_IMAGE` to its exact tag, then run `docker compose -f compose.yml up -d`. Its default address is also http://127.0.0.1:8090. Its separate `beta_data` volume persists account and device data.
+### Docker package
+
+Download and extract **netwos-beta-container.zip**. Install Docker Engine with Compose v2, or Docker Desktop using Linux containers. The standalone Windows/Linux executables above do not need Docker.
+
+Open a terminal in the extracted Docker package folder and load its bundled image:
+
+```sh
+docker load -i netwos-beta-image.tar
+```
+
+Copy the supplied environment example. It already contains the matching image tag. On Windows PowerShell:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+On Linux:
+
+```sh
+cp .env.example .env
+```
+
+Then start the app:
+
+```sh
+docker compose -f compose.yml up -d
+```
+
+Visit **http://127.0.0.1:8090** on the same computer. Continue with step 2 below. This runs in the background, so you can close the terminal. Its separate `beta_data` volume persists your account, encryption key and device data.
+
+Use `docker compose -f compose.yml stop` to stop it and `docker compose -f compose.yml start` to start it again, from the same folder. Do not remove the data volume when stopping or upgrading. Run one local beta at a time on port 8090.
 
 ## 2. Sign in and replace the default password
 

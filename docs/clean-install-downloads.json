@@ -1,0 +1,32 @@
+{
+  "anonymous": true,
+  "source": "public release URLs only",
+  "files": [
+    {
+      "file": "beta-validation.json",
+      "sha256": "eadf34bb4d36c9d754767de994a9ed5486ee9ab4e6a6d658747b82ceb5590f8c",
+      "bytes": 2218
+    },
+    {
+      "file": "netwos-beta-container.zip",
+      "sha256": "4206498e6c3325bb9af0eb056cf2a67237ece033a84ed46e61dd18e9af1f5ec7",
+      "bytes": 14286331
+    },
+    {
+      "file": "netwos-beta-linux-x64.tar.gz",
+      "sha256": "e0c655e45f453fb8d629a447c4b943499946ded3ded774a9eb8955682b0db029",
+      "bytes": 13942234
+    },
+    {
+      "file": "netwos-beta-windows-x64.zip",
+      "sha256": "982d9bc34d375d17c3cf16b2c99ffdcbbe69c62ea85f9416e0f6947b6f9632d9",
+      "bytes": 13514111
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "sha256": "38cf4edf1d5c79af931fe9b60eb56f062d654f48271ba6df917238562bf57888",
+      "bytes": 284
+    }
+  ],
+  "public_checksum_file_matched": true
+}

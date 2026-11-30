@@ -49,6 +49,8 @@ The beta is available for **Windows x64**, **Linux x64** and **Docker**. The sta
 
 **Start with [HOWTO.md](HOWTO.md):** six screenshots walk through startup, first sign-in, password replacement, optional 2FA and adding a device. Each package also includes this guide, setup screenshots and license notices.
 
+[Clean-install test results](docs/clean-install-test.md) cover fresh public downloads, first setup, optional 2FA, device verification and restart persistence on Windows, Linux and Docker.
+
 A new beta installation uses **`admin` / `admin`** and requires a password change before opening the dashboard. Two-factor authentication is optional through **Settings > Account Security**. Existing installations retain their owner and authentication policy. The initial listener is local only. Windows builds are unsigned; verify the download against the release checksums.
 
 This is a pre-release for testing. Device readings depend on the supported profile and firmware shown in the editor. Keep the previous version and a matching data backup before an upgrade. Application source remains private; testers do not need access to the source repository.
